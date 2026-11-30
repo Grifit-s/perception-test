@@ -40,3 +40,71 @@ body {
   0%, 100% { transform: translate(0, 0) scale(1); }
   33% { transform: translate(40px, -40px) scale(1.1); }
   66
+  /* Экран приветствия */
+.welcome-screen {
+  text-align: center;
+  padding: 40px 20px;
+}
+.welcome-screen h1 {
+  font-size: 42px;
+  margin: 20px 0;
+  color: #fff;
+}
+.welcome-screen .subtitle {
+  font-size: 18px;
+  color: #b0b0c0;
+  margin-bottom: 40px;
+}
+.start-btn {
+  font-size: 18px;
+  padding: 18px 36px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.welcome-screen .logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.logo-mark { color: #4f7cff; }
+
+/* Улучшенная читаемость текста */
+.question h2 {
+  color: #fff !important;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+.q-number {
+  color: #4f7cff !important;
+  font-size: 16px;
+  font-weight: 700;
+}
+.hero h1 { color: #fff; }
+
+/* Подвал */
+.footer {
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  color: #8a8a9a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.footer a {
+  color: #4f7cff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer a:hover { color: #7c5cff; }
+.footer .copyright {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.6;
+}
