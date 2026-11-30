@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a1a;
+  --surface: #ffffff;
+  --text: #1a1a2e;
+  --text-muted: #6b6b80;
+  --border: #ececf3;
+  --primary: #4f7cff;
+  --radius: 20px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Manrope', -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0a0a1a;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: var(--text);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Декоративные пятна */
+.blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+  z-index: 0;
+  pointer-events: none;
+  animation: float 20s infinite ease-in-out;
+}
+.blob-1 { width: 500px; height: 500px; background: #4f7cff; top: -200px; left: -200px; }
+.blob-2 { width: 400px; height: 400px; background: #a45cff; bottom: -150px; right: -100px; animation-delay: -7s; }
+.blob-3 { width: 350px; height: 350px; background: #ff9f4f; top: 40%; right: 20%; animation-delay: -14s; opacity: 0.25; }
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -40px) scale(1.1); }
+  66

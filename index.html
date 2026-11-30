@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Узнай свой тип восприятия · NeuroType</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Декоративные пятна -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="logo">
+        <span class="logo-mark">◈</span>
+        <span>NeuroType</span>
+      </div>
+      <h1>Узнай свой <span class="gradient-text">тип восприятия</span></h1>
+      <p class="subtitle">18 вопросов · 2 минуты · персональные инструменты для запоминания</p>
+    </header>
+
+    <div class="progress-wrap">
+      <div class="progress-info">
+        <span id="progressText">Вопрос 1 из 18</span>
+        <span id="progressPercent">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <div id="quiz" class="quiz"></div>
+
+    <div class="nav-buttons">
+      <button id="prevBtn" class="btn btn-secondary" disabled>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+        Назад
+      </button>
+      <button id="nextBtn" class="btn btn-primary" disabled>
+        Далее
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
