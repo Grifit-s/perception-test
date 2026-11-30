@@ -1,4 +1,17 @@
-const questions = [
+// Логика переключения экранов
+document.addEventListener("DOMContentLoaded", () => {
+  const welcomeScreen = document.getElementById("welcomeScreen");
+  const quizScreen = document.getElementById("quizScreen");
+  const startBtn = document.getElementById("startBtn");
+
+  if (startBtn) {
+    startBtn.addEventListener("click", () => {
+      welcomeScreen.style.display = "none";
+      quizScreen.style.display = "block";
+      render(); // Запускаем отрисовку первого вопроса
+    });
+  }
+});const questions = [
   {
     q: "Как тебе проще запомнить новый номер телефона?",
     options: [
