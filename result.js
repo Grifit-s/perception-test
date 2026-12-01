@@ -94,7 +94,7 @@ if (!result) {
 
   content.innerHTML = `
     <div class="result-hero">
-      <div class="result-badge">Твой результат для ЕГЭ</div>
+      <div class="result-badge">Помощник для ЕГЭ · Личный кабинет</div>
       <div class="result-icon" style="background:${mainType.gradient}">${mainType.icon}</div>
       <h1 class="result-title">Ты — ${mainType.name}</h1>
       <p class="result-tagline" style="color:#fff; font-size: 18px; margin-top:20px; max-width: 600px; margin-left: auto; margin-right: auto;">
